@@ -9,4 +9,5 @@ It's a lightweight data structure solution mostly aimed at a linked dictionary.
 
 ## Linked Dictionary
 ![Deconstruction of a linked dictionary](https://i.ibb.co/rx3ZS79/Linked-Dictionary.png)
+
 The above diagram shows how a linked dictionary works, there are nodes which contain two objects, a string pair and a reference to the next node. The string pair itself contains two char pointers (strings).
