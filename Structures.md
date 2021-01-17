@@ -22,10 +22,12 @@ In order to make use of this library, make sure to include the header in your fi
 ```
 (Mind the difference between <> and "")
 
-To create a dictionary, creat a variable of type struct dictionary and assign the result of create_dictionary() to it:
+To create a dictionary, create a variable of type struct dictionary and assign the result of create_dictionary() to it:
 ```C
 struct dictionary _dictionary = create_dictionary();
 ```
+
+Now feel free to store data within the dictionary using add, remove, look_up and whatnot.
 
 And always remember to call destroy_dictionary() at the end to clean up your memory:
 ```C
