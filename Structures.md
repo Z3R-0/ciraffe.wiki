@@ -1,5 +1,5 @@
 # Structures
-The structures library is one written specifically for this project. 
+The structures library is one written specifically for this project. However it was written with publishing in mind.
 
 ***
 
