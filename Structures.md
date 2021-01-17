@@ -31,5 +31,5 @@ Now feel free to store data within the dictionary using add, remove, look_up and
 
 And always remember to call destroy_dictionary() at the end to clean up your memory:
 ```C
-destroy_dictionary();
+destroy_dictionary(_dictionary);
 ```
